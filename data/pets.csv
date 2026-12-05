@@ -1,0 +1,501 @@
+pet_id,pet_name,species,breed,date_of_birth,sex,weight_kg,synthetic_record
+PET0001,Bella_0001,Dog,Labrador Retriever,2024-03-04,Female,22.0,True
+PET0002,Luna_0002,Dog,Golden Retriever,2019-10-01,Male,16.9,True
+PET0003,Lucy_0003,Dog,Dachshund,2024-08-03,Male,23.2,True
+PET0004,Rocky_0004,Dog,Labrador Retriever,2023-08-16,Male,30.2,True
+PET0005,Luna_0005,Dog,German Shepherd,2018-01-19,Male,16.1,True
+PET0006,Luna_0006,Dog,Dachshund,2023-04-18,Female,16.1,True
+PET0007,Milo_0007,Dog,Mixed Breed,2019-06-22,Female,30.6,True
+PET0008,Teddy_0008,Dog,Golden Retriever,2017-01-27,Female,24.1,True
+PET0009,Charlie_0009,Dog,Golden Retriever,2020-10-25,Male,14.2,True
+PET0010,Coco_0010,Dog,Indie,2025-07-25,Male,22.3,True
+PET0011,Bella_0011,Dog,Shih Tzu,2021-04-06,Female,14.3,True
+PET0012,Charlie_0012,Dog,Labrador Retriever,2023-10-09,Female,14.3,True
+PET0013,Bella_0013,Dog,Pomeranian,2023-01-06,Male,19.9,True
+PET0014,Charlie_0014,Dog,Mixed Breed,2023-03-12,Female,2.7,True
+PET0015,Luna_0015,Dog,Indie,2023-06-23,Male,4.2,True
+PET0016,Luna_0016,Dog,Beagle,2024-06-01,Male,13.5,True
+PET0017,Leo_0017,Dog,Indie,2019-08-12,Female,9.9,True
+PET0018,Milo_0018,Dog,Shih Tzu,2020-02-13,Male,20.5,True
+PET0019,Coco_0019,Dog,German Shepherd,2021-02-25,Female,10.7,True
+PET0020,Ruby_0020,Dog,Indie,2024-11-14,Male,6.7,True
+PET0021,Lucy_0021,Dog,German Shepherd,2022-12-28,Male,29.7,True
+PET0022,Rocky_0022,Dog,Beagle,2022-03-09,Male,16.2,True
+PET0023,Coco_0023,Dog,Labrador Retriever,2024-09-05,Male,18.5,True
+PET0024,Teddy_0024,Dog,Shih Tzu,2017-05-12,Female,6.6,True
+PET0025,Bella_0025,Dog,German Shepherd,2020-01-02,Female,13.6,True
+PET0026,Buddy_0026,Dog,Pug,2019-05-21,Female,18.9,True
+PET0027,Milo_0027,Dog,Golden Retriever,2024-03-18,Female,8.8,True
+PET0028,Luna_0028,Dog,Dachshund,2018-07-26,Female,21.0,True
+PET0029,Oreo_0029,Dog,Pomeranian,2025-05-18,Female,13.2,True
+PET0030,Luna_0030,Dog,Golden Retriever,2021-01-22,Female,15.7,True
+PET0031,Teddy_0031,Dog,Labrador Retriever,2018-01-08,Male,13.2,True
+PET0032,Buddy_0032,Dog,Golden Retriever,2018-09-19,Female,32.8,True
+PET0033,Bella_0033,Dog,Pomeranian,2023-09-09,Female,17.9,True
+PET0034,Milo_0034,Dog,Dachshund,2023-09-07,Female,9.5,True
+PET0035,Leo_0035,Dog,Labrador Retriever,2023-03-17,Male,24.6,True
+PET0036,Ruby_0036,Dog,Dachshund,2024-08-24,Female,8.2,True
+PET0037,Buddy_0037,Dog,Shih Tzu,2025-08-15,Male,19.7,True
+PET0038,Rocky_0038,Dog,Golden Retriever,2020-04-17,Female,2.5,True
+PET0039,Lucy_0039,Dog,Beagle,2017-01-14,Male,7.4,True
+PET0040,Ruby_0040,Dog,Indie,2022-09-11,Female,19.6,True
+PET0041,Daisy_0041,Dog,Mixed Breed,2024-03-02,Male,23.9,True
+PET0042,Coco_0042,Dog,Golden Retriever,2018-09-19,Male,19.4,True
+PET0043,Coco_0043,Dog,Pug,2023-09-20,Male,17.1,True
+PET0044,Ruby_0044,Dog,Shih Tzu,2018-04-04,Female,15.6,True
+PET0045,Bruno_0045,Dog,German Shepherd,2019-09-08,Male,6.2,True
+PET0046,Lucy_0046,Dog,Pug,2017-12-17,Male,12.2,True
+PET0047,Daisy_0047,Dog,Golden Retriever,2025-07-13,Male,14.3,True
+PET0048,Milo_0048,Dog,Dachshund,2024-05-26,Male,26.5,True
+PET0049,Daisy_0049,Dog,Mixed Breed,2019-12-22,Female,20.7,True
+PET0050,Ruby_0050,Dog,Dachshund,2019-05-18,Male,3.9,True
+PET0051,Charlie_0051,Dog,Pomeranian,2024-12-30,Female,20.6,True
+PET0052,Ruby_0052,Dog,Dachshund,2021-11-30,Female,14.9,True
+PET0053,Luna_0053,Dog,German Shepherd,2018-05-11,Male,12.6,True
+PET0054,Bruno_0054,Dog,Mixed Breed,2020-10-16,Male,22.9,True
+PET0055,Luna_0055,Dog,Labrador Retriever,2023-08-08,Male,26.2,True
+PET0056,Buddy_0056,Dog,Labrador Retriever,2024-12-09,Male,25.5,True
+PET0057,Ruby_0057,Dog,Labrador Retriever,2017-10-04,Female,11.3,True
+PET0058,Daisy_0058,Dog,German Shepherd,2017-10-18,Female,15.5,True
+PET0059,Milo_0059,Dog,German Shepherd,2024-07-03,Male,20.7,True
+PET0060,Ruby_0060,Dog,Mixed Breed,2025-02-10,Female,25.8,True
+PET0061,Teddy_0061,Dog,Pug,2019-09-23,Female,14.2,True
+PET0062,Bella_0062,Dog,Indie,2019-02-19,Female,16.5,True
+PET0063,Rocky_0063,Dog,Pomeranian,2020-12-22,Female,9.1,True
+PET0064,Bruno_0064,Dog,Indie,2025-03-06,Male,8.4,True
+PET0065,Lucy_0065,Dog,Shih Tzu,2021-07-08,Male,24.5,True
+PET0066,Luna_0066,Dog,German Shepherd,2019-10-16,Female,28.8,True
+PET0067,Rocky_0067,Dog,Golden Retriever,2018-07-29,Female,17.4,True
+PET0068,Luna_0068,Dog,Indie,2022-03-10,Female,26.0,True
+PET0069,Bella_0069,Dog,Labrador Retriever,2023-03-05,Male,20.9,True
+PET0070,Ruby_0070,Dog,German Shepherd,2018-01-18,Male,12.8,True
+PET0071,Milo_0071,Dog,Pug,2021-07-23,Male,20.9,True
+PET0072,Ruby_0072,Dog,Labrador Retriever,2021-07-01,Male,30.3,True
+PET0073,Bruno_0073,Dog,Pomeranian,2021-04-02,Female,17.7,True
+PET0074,Teddy_0074,Dog,Pug,2025-10-17,Female,30.5,True
+PET0075,Lucy_0075,Dog,Dachshund,2021-09-29,Female,2.5,True
+PET0076,Luna_0076,Dog,Beagle,2018-09-27,Male,24.6,True
+PET0077,Oreo_0077,Dog,Dachshund,2017-08-28,Male,18.7,True
+PET0078,Coco_0078,Dog,Labrador Retriever,2025-05-22,Male,15.6,True
+PET0079,Milo_0079,Dog,Dachshund,2023-07-21,Male,18.7,True
+PET0080,Daisy_0080,Dog,Indie,2017-08-21,Male,2.5,True
+PET0081,Oreo_0081,Dog,Indie,2017-10-08,Male,16.2,True
+PET0082,Bella_0082,Dog,Mixed Breed,2021-07-12,Male,20.9,True
+PET0083,Oreo_0083,Dog,Labrador Retriever,2023-06-30,Male,29.8,True
+PET0084,Buddy_0084,Dog,Mixed Breed,2021-09-14,Female,13.9,True
+PET0085,Luna_0085,Dog,Shih Tzu,2019-12-05,Male,11.5,True
+PET0086,Rocky_0086,Dog,Golden Retriever,2019-12-24,Female,14.0,True
+PET0087,Coco_0087,Dog,Indie,2022-02-16,Male,25.3,True
+PET0088,Oreo_0088,Dog,Mixed Breed,2022-02-21,Male,20.6,True
+PET0089,Daisy_0089,Dog,German Shepherd,2017-10-28,Female,13.8,True
+PET0090,Ruby_0090,Dog,Shih Tzu,2018-06-27,Male,22.1,True
+PET0091,Coco_0091,Dog,Beagle,2019-09-28,Male,18.8,True
+PET0092,Leo_0092,Dog,Dachshund,2021-11-30,Female,25.7,True
+PET0093,Teddy_0093,Dog,Dachshund,2023-11-11,Male,12.4,True
+PET0094,Leo_0094,Dog,Dachshund,2024-06-28,Female,15.4,True
+PET0095,Bella_0095,Dog,Golden Retriever,2024-06-10,Female,14.9,True
+PET0096,Ruby_0096,Dog,Indie,2018-04-18,Male,6.3,True
+PET0097,Charlie_0097,Dog,Mixed Breed,2020-01-21,Male,20.4,True
+PET0098,Coco_0098,Dog,German Shepherd,2025-01-18,Female,20.1,True
+PET0099,Milo_0099,Dog,Beagle,2022-09-02,Male,18.0,True
+PET0100,Buddy_0100,Dog,Pomeranian,2018-01-14,Female,16.1,True
+PET0101,Bruno_0101,Dog,Shih Tzu,2017-06-30,Male,6.7,True
+PET0102,Charlie_0102,Dog,Golden Retriever,2024-02-23,Female,14.6,True
+PET0103,Lucy_0103,Dog,Pomeranian,2023-03-10,Male,15.3,True
+PET0104,Bella_0104,Dog,Golden Retriever,2018-04-04,Male,11.6,True
+PET0105,Oreo_0105,Dog,Dachshund,2021-02-21,Male,16.7,True
+PET0106,Max_0106,Dog,Labrador Retriever,2021-10-27,Female,21.2,True
+PET0107,Ruby_0107,Dog,Labrador Retriever,2021-02-02,Female,33.1,True
+PET0108,Buddy_0108,Dog,German Shepherd,2019-05-11,Male,19.4,True
+PET0109,Teddy_0109,Dog,Dachshund,2020-12-19,Female,20.1,True
+PET0110,Lucy_0110,Dog,Golden Retriever,2023-12-18,Male,17.4,True
+PET0111,Teddy_0111,Dog,Golden Retriever,2018-10-28,Female,2.6,True
+PET0112,Max_0112,Dog,Shih Tzu,2017-04-12,Female,17.8,True
+PET0113,Buddy_0113,Dog,German Shepherd,2025-12-30,Female,18.5,True
+PET0114,Teddy_0114,Dog,Indie,2018-10-15,Female,37.7,True
+PET0115,Leo_0115,Dog,Pug,2017-06-08,Male,16.5,True
+PET0116,Leo_0116,Dog,Pug,2019-03-29,Female,20.4,True
+PET0117,Leo_0117,Dog,German Shepherd,2020-06-04,Male,17.7,True
+PET0118,Buddy_0118,Dog,German Shepherd,2017-04-07,Female,8.7,True
+PET0119,Charlie_0119,Dog,Indie,2020-09-06,Female,27.1,True
+PET0120,Buddy_0120,Dog,Dachshund,2020-12-09,Female,24.0,True
+PET0121,Leo_0121,Dog,Dachshund,2024-08-15,Female,24.3,True
+PET0122,Bella_0122,Dog,Beagle,2017-04-24,Male,10.7,True
+PET0123,Charlie_0123,Dog,Labrador Retriever,2023-07-07,Male,29.2,True
+PET0124,Rocky_0124,Dog,Shih Tzu,2023-09-10,Female,6.8,True
+PET0125,Oreo_0125,Dog,Dachshund,2021-11-23,Male,22.7,True
+PET0126,Ruby_0126,Dog,Mixed Breed,2021-04-27,Male,35.5,True
+PET0127,Bruno_0127,Dog,Pomeranian,2019-11-10,Male,10.1,True
+PET0128,Ruby_0128,Dog,Dachshund,2022-10-31,Male,13.5,True
+PET0129,Rocky_0129,Dog,Indie,2021-01-31,Female,18.8,True
+PET0130,Coco_0130,Dog,Indie,2023-12-28,Female,14.0,True
+PET0131,Charlie_0131,Dog,Pomeranian,2022-09-09,Female,5.6,True
+PET0132,Lucy_0132,Dog,Beagle,2021-07-07,Male,18.5,True
+PET0133,Rocky_0133,Dog,Pomeranian,2019-02-25,Male,9.5,True
+PET0134,Oreo_0134,Dog,Beagle,2023-11-27,Female,21.8,True
+PET0135,Leo_0135,Dog,Labrador Retriever,2023-02-23,Female,10.6,True
+PET0136,Luna_0136,Dog,Pomeranian,2020-03-21,Female,30.4,True
+PET0137,Milo_0137,Dog,Pug,2022-03-20,Male,11.7,True
+PET0138,Milo_0138,Dog,Golden Retriever,2022-09-25,Male,15.4,True
+PET0139,Daisy_0139,Dog,Mixed Breed,2020-03-08,Female,24.5,True
+PET0140,Leo_0140,Dog,German Shepherd,2018-01-18,Female,8.2,True
+PET0141,Teddy_0141,Dog,German Shepherd,2019-07-10,Male,19.8,True
+PET0142,Bruno_0142,Dog,German Shepherd,2017-04-11,Female,28.5,True
+PET0143,Leo_0143,Dog,Indie,2023-11-09,Female,5.1,True
+PET0144,Ruby_0144,Dog,Mixed Breed,2021-08-25,Male,19.5,True
+PET0145,Lucy_0145,Dog,Pomeranian,2025-01-21,Female,20.1,True
+PET0146,Luna_0146,Dog,Golden Retriever,2021-06-25,Male,24.3,True
+PET0147,Leo_0147,Dog,Indie,2025-06-03,Female,8.1,True
+PET0148,Max_0148,Dog,Dachshund,2019-06-16,Female,7.4,True
+PET0149,Daisy_0149,Dog,German Shepherd,2017-07-25,Male,22.2,True
+PET0150,Max_0150,Dog,Pug,2022-02-13,Female,20.4,True
+PET0151,Ruby_0151,Dog,Pug,2025-06-21,Female,20.0,True
+PET0152,Milo_0152,Dog,Golden Retriever,2023-02-23,Female,20.8,True
+PET0153,Charlie_0153,Dog,German Shepherd,2022-01-18,Female,12.6,True
+PET0154,Teddy_0154,Dog,Dachshund,2025-08-03,Female,19.9,True
+PET0155,Luna_0155,Dog,Beagle,2024-01-12,Female,20.3,True
+PET0156,Lucy_0156,Dog,Beagle,2017-11-14,Male,12.3,True
+PET0157,Coco_0157,Dog,Shih Tzu,2020-01-18,Male,32.9,True
+PET0158,Max_0158,Dog,German Shepherd,2018-07-21,Female,21.8,True
+PET0159,Max_0159,Dog,German Shepherd,2024-10-13,Male,8.5,True
+PET0160,Rocky_0160,Dog,Shih Tzu,2021-08-27,Female,23.3,True
+PET0161,Bruno_0161,Dog,German Shepherd,2021-08-31,Female,10.2,True
+PET0162,Ruby_0162,Dog,Mixed Breed,2021-05-15,Male,24.3,True
+PET0163,Oreo_0163,Dog,Pomeranian,2025-08-02,Female,27.3,True
+PET0164,Coco_0164,Dog,Beagle,2017-01-25,Female,11.4,True
+PET0165,Daisy_0165,Dog,Dachshund,2021-09-13,Male,25.7,True
+PET0166,Luna_0166,Dog,Beagle,2022-06-23,Female,21.3,True
+PET0167,Bruno_0167,Dog,Pomeranian,2022-06-13,Female,24.6,True
+PET0168,Buddy_0168,Dog,Pomeranian,2024-07-02,Male,33.2,True
+PET0169,Ruby_0169,Dog,Golden Retriever,2022-03-30,Male,16.0,True
+PET0170,Oreo_0170,Dog,Mixed Breed,2021-06-02,Male,12.0,True
+PET0171,Buddy_0171,Dog,Pomeranian,2017-12-10,Male,10.9,True
+PET0172,Max_0172,Dog,Labrador Retriever,2022-03-07,Female,11.5,True
+PET0173,Coco_0173,Dog,German Shepherd,2021-04-02,Female,17.4,True
+PET0174,Coco_0174,Dog,Pomeranian,2020-08-31,Female,20.7,True
+PET0175,Leo_0175,Dog,Pomeranian,2025-06-08,Female,20.2,True
+PET0176,Milo_0176,Dog,Labrador Retriever,2017-12-02,Male,24.6,True
+PET0177,Luna_0177,Dog,Indie,2020-12-04,Male,18.1,True
+PET0178,Bruno_0178,Dog,German Shepherd,2025-06-17,Male,29.6,True
+PET0179,Oreo_0179,Dog,Golden Retriever,2017-03-25,Male,15.9,True
+PET0180,Milo_0180,Dog,Indie,2018-06-02,Male,39.8,True
+PET0181,Lucy_0181,Dog,Beagle,2022-03-20,Female,23.0,True
+PET0182,Oreo_0182,Dog,Mixed Breed,2018-11-19,Male,11.1,True
+PET0183,Leo_0183,Dog,Golden Retriever,2025-09-21,Female,9.4,True
+PET0184,Oreo_0184,Dog,Labrador Retriever,2018-03-19,Female,21.9,True
+PET0185,Buddy_0185,Dog,Pomeranian,2023-06-17,Female,16.2,True
+PET0186,Luna_0186,Dog,Indie,2025-01-07,Male,23.7,True
+PET0187,Lucy_0187,Dog,Beagle,2018-02-22,Male,21.8,True
+PET0188,Oreo_0188,Dog,Labrador Retriever,2025-12-06,Female,17.4,True
+PET0189,Rocky_0189,Dog,Shih Tzu,2022-12-23,Male,11.2,True
+PET0190,Buddy_0190,Dog,Shih Tzu,2022-09-04,Male,5.9,True
+PET0191,Leo_0191,Dog,Pug,2021-09-17,Male,14.4,True
+PET0192,Coco_0192,Dog,Pug,2021-11-11,Male,24.9,True
+PET0193,Max_0193,Dog,Dachshund,2021-11-19,Female,19.7,True
+PET0194,Teddy_0194,Dog,Dachshund,2023-11-28,Female,8.0,True
+PET0195,Rocky_0195,Dog,Mixed Breed,2022-03-20,Female,19.4,True
+PET0196,Leo_0196,Dog,German Shepherd,2020-08-13,Male,21.1,True
+PET0197,Ruby_0197,Dog,Pug,2020-02-17,Male,10.9,True
+PET0198,Milo_0198,Dog,Mixed Breed,2025-06-01,Female,19.2,True
+PET0199,Bruno_0199,Dog,Pug,2020-10-09,Female,18.5,True
+PET0200,Milo_0200,Dog,German Shepherd,2019-01-15,Female,8.9,True
+PET0201,Charlie_0201,Dog,Shih Tzu,2025-12-12,Female,20.9,True
+PET0202,Lucy_0202,Dog,Beagle,2023-09-08,Male,22.5,True
+PET0203,Luna_0203,Dog,Indie,2022-10-18,Male,26.7,True
+PET0204,Rocky_0204,Dog,Pug,2025-01-28,Male,26.4,True
+PET0205,Milo_0205,Dog,Pug,2024-09-29,Female,7.0,True
+PET0206,Bruno_0206,Dog,Indie,2025-11-22,Female,10.5,True
+PET0207,Rocky_0207,Dog,German Shepherd,2019-06-27,Female,22.1,True
+PET0208,Oreo_0208,Dog,Shih Tzu,2024-06-12,Female,22.1,True
+PET0209,Daisy_0209,Dog,Shih Tzu,2023-03-18,Female,22.1,True
+PET0210,Daisy_0210,Dog,Shih Tzu,2025-05-14,Female,48.0,True
+PET0211,Milo_0211,Dog,Beagle,2024-11-18,Female,22.6,True
+PET0212,Luna_0212,Dog,Indie,2019-10-27,Male,27.1,True
+PET0213,Bella_0213,Dog,Dachshund,2020-07-16,Male,25.6,True
+PET0214,Luna_0214,Dog,Pug,2019-02-24,Female,23.2,True
+PET0215,Oreo_0215,Dog,Dachshund,2025-02-15,Female,15.5,True
+PET0216,Leo_0216,Dog,German Shepherd,2018-02-16,Female,24.1,True
+PET0217,Coco_0217,Dog,Golden Retriever,2019-07-21,Female,11.8,True
+PET0218,Lucy_0218,Dog,Dachshund,2017-02-27,Male,16.1,True
+PET0219,Bruno_0219,Dog,Labrador Retriever,2020-01-29,Female,14.1,True
+PET0220,Max_0220,Dog,Pug,2024-10-27,Male,18.7,True
+PET0221,Oreo_0221,Dog,Beagle,2017-02-20,Female,36.5,True
+PET0222,Milo_0222,Dog,Shih Tzu,2022-05-15,Male,3.1,True
+PET0223,Charlie_0223,Dog,Pug,2017-07-30,Male,23.5,True
+PET0224,Rocky_0224,Dog,Pug,2017-09-25,Male,5.1,True
+PET0225,Buddy_0225,Dog,Labrador Retriever,2023-06-22,Male,14.2,True
+PET0226,Teddy_0226,Dog,Mixed Breed,2018-09-04,Female,26.7,True
+PET0227,Luna_0227,Dog,Indie,2017-12-15,Female,18.5,True
+PET0228,Oreo_0228,Dog,Mixed Breed,2023-10-20,Male,9.4,True
+PET0229,Daisy_0229,Dog,Pomeranian,2025-09-13,Female,12.3,True
+PET0230,Charlie_0230,Dog,Mixed Breed,2021-12-19,Female,23.4,True
+PET0231,Oreo_0231,Dog,Mixed Breed,2020-06-04,Male,12.2,True
+PET0232,Lucy_0232,Dog,Indie,2023-11-03,Male,19.7,True
+PET0233,Luna_0233,Dog,Beagle,2024-01-07,Male,18.4,True
+PET0234,Luna_0234,Dog,Golden Retriever,2018-10-06,Male,12.8,True
+PET0235,Bruno_0235,Dog,Pomeranian,2018-10-04,Female,35.2,True
+PET0236,Oreo_0236,Dog,Pug,2024-09-24,Female,23.1,True
+PET0237,Luna_0237,Dog,Beagle,2017-05-14,Female,2.5,True
+PET0238,Leo_0238,Dog,Pug,2024-11-19,Male,19.5,True
+PET0239,Luna_0239,Dog,Beagle,2024-09-16,Male,12.7,True
+PET0240,Bella_0240,Dog,Dachshund,2021-10-08,Male,24.8,True
+PET0241,Max_0241,Dog,Beagle,2024-04-06,Male,11.7,True
+PET0242,Bruno_0242,Dog,Golden Retriever,2017-10-20,Female,17.1,True
+PET0243,Lucy_0243,Dog,Mixed Breed,2023-09-04,Female,22.0,True
+PET0244,Bella_0244,Dog,Pug,2021-12-04,Female,24.9,True
+PET0245,Rocky_0245,Dog,Beagle,2024-11-06,Female,8.4,True
+PET0246,Bella_0246,Dog,Mixed Breed,2021-11-29,Male,15.3,True
+PET0247,Lucy_0247,Dog,Shih Tzu,2021-11-05,Female,14.2,True
+PET0248,Bella_0248,Dog,German Shepherd,2017-04-16,Male,12.8,True
+PET0249,Buddy_0249,Dog,Beagle,2025-07-30,Male,32.1,True
+PET0250,Teddy_0250,Dog,Golden Retriever,2025-07-23,Female,21.2,True
+PET0251,Buddy_0251,Dog,Pug,2022-10-27,Female,7.9,True
+PET0252,Oreo_0252,Dog,Pomeranian,2019-01-14,Female,25.3,True
+PET0253,Milo_0253,Dog,Shih Tzu,2018-01-09,Female,35.0,True
+PET0254,Coco_0254,Dog,Indie,2020-09-27,Male,26.3,True
+PET0255,Rocky_0255,Dog,Pug,2020-09-12,Female,5.8,True
+PET0256,Rocky_0256,Dog,Dachshund,2024-06-06,Male,14.1,True
+PET0257,Bella_0257,Dog,Shih Tzu,2022-02-06,Female,28.1,True
+PET0258,Bella_0258,Dog,Pomeranian,2020-08-17,Male,12.3,True
+PET0259,Leo_0259,Dog,Dachshund,2024-05-17,Female,21.6,True
+PET0260,Bruno_0260,Dog,German Shepherd,2021-08-20,Female,24.2,True
+PET0261,Teddy_0261,Dog,Pug,2023-12-26,Female,10.6,True
+PET0262,Bruno_0262,Dog,German Shepherd,2025-07-10,Female,17.5,True
+PET0263,Max_0263,Dog,Beagle,2023-02-28,Female,2.5,True
+PET0264,Milo_0264,Dog,Indie,2024-10-31,Male,9.8,True
+PET0265,Oreo_0265,Dog,German Shepherd,2024-01-25,Male,16.0,True
+PET0266,Daisy_0266,Dog,Labrador Retriever,2020-06-26,Female,8.0,True
+PET0267,Luna_0267,Dog,Indie,2018-01-17,Female,31.1,True
+PET0268,Buddy_0268,Dog,Golden Retriever,2018-04-27,Female,6.6,True
+PET0269,Charlie_0269,Dog,Dachshund,2025-01-14,Female,14.5,True
+PET0270,Leo_0270,Dog,Pug,2021-08-29,Female,19.0,True
+PET0271,Milo_0271,Dog,Dachshund,2019-09-26,Male,29.5,True
+PET0272,Luna_0272,Dog,Mixed Breed,2021-04-21,Male,6.5,True
+PET0273,Charlie_0273,Dog,Pomeranian,2017-10-13,Female,27.3,True
+PET0274,Daisy_0274,Dog,Beagle,2025-11-01,Male,18.1,True
+PET0275,Lucy_0275,Dog,Beagle,2020-03-04,Female,10.1,True
+PET0276,Milo_0276,Dog,Dachshund,2018-09-01,Female,21.7,True
+PET0277,Coco_0277,Dog,Dachshund,2020-11-14,Female,19.6,True
+PET0278,Ruby_0278,Dog,Shih Tzu,2022-02-09,Male,13.2,True
+PET0279,Luna_0279,Dog,Mixed Breed,2024-10-27,Female,18.6,True
+PET0280,Leo_0280,Dog,Pomeranian,2019-08-15,Male,14.9,True
+PET0281,Lucy_0281,Dog,Pug,2020-07-27,Female,18.9,True
+PET0282,Buddy_0282,Dog,Golden Retriever,2021-05-01,Female,23.3,True
+PET0283,Max_0283,Dog,Dachshund,2017-06-01,Female,30.7,True
+PET0284,Leo_0284,Dog,Pug,2018-02-16,Male,8.1,True
+PET0285,Ruby_0285,Dog,Pug,2022-11-25,Male,35.1,True
+PET0286,Max_0286,Dog,Pomeranian,2025-02-07,Male,2.5,True
+PET0287,Milo_0287,Dog,Beagle,2017-11-03,Female,16.8,True
+PET0288,Lucy_0288,Dog,Pomeranian,2023-12-28,Male,22.7,True
+PET0289,Leo_0289,Dog,Dachshund,2020-09-07,Female,20.2,True
+PET0290,Buddy_0290,Dog,Pug,2020-07-21,Male,13.0,True
+PET0291,Bella_0291,Dog,German Shepherd,2023-12-05,Female,16.3,True
+PET0292,Lucy_0292,Dog,Indie,2019-07-21,Female,14.1,True
+PET0293,Teddy_0293,Dog,Indie,2018-02-08,Female,13.3,True
+PET0294,Lucy_0294,Dog,Beagle,2018-11-13,Male,24.8,True
+PET0295,Coco_0295,Dog,Labrador Retriever,2017-07-08,Female,20.9,True
+PET0296,Coco_0296,Dog,Pomeranian,2021-01-08,Male,12.5,True
+PET0297,Daisy_0297,Dog,Pomeranian,2019-09-28,Male,25.2,True
+PET0298,Max_0298,Dog,Indie,2018-11-28,Female,20.5,True
+PET0299,Buddy_0299,Dog,German Shepherd,2023-12-14,Female,24.5,True
+PET0300,Max_0300,Dog,German Shepherd,2023-07-17,Female,23.0,True
+PET0301,Charlie_0301,Dog,Pug,2024-02-26,Female,11.4,True
+PET0302,Bruno_0302,Dog,Pug,2024-06-24,Female,13.5,True
+PET0303,Daisy_0303,Dog,Golden Retriever,2024-08-07,Male,24.0,True
+PET0304,Coco_0304,Dog,Mixed Breed,2021-12-15,Female,22.9,True
+PET0305,Rocky_0305,Dog,Beagle,2024-03-02,Female,17.8,True
+PET0306,Luna_0306,Dog,Pomeranian,2020-05-22,Female,18.9,True
+PET0307,Luna_0307,Dog,Pomeranian,2018-03-13,Female,28.2,True
+PET0308,Charlie_0308,Dog,Beagle,2023-06-13,Male,13.3,True
+PET0309,Rocky_0309,Dog,Beagle,2024-05-20,Male,22.4,True
+PET0310,Leo_0310,Dog,Labrador Retriever,2023-05-08,Female,16.4,True
+PET0311,Teddy_0311,Dog,German Shepherd,2020-03-18,Female,16.3,True
+PET0312,Buddy_0312,Dog,German Shepherd,2019-06-17,Female,26.8,True
+PET0313,Teddy_0313,Dog,Golden Retriever,2024-08-08,Male,24.6,True
+PET0314,Buddy_0314,Dog,Labrador Retriever,2024-01-15,Female,24.5,True
+PET0315,Milo_0315,Dog,Labrador Retriever,2025-11-05,Female,28.4,True
+PET0316,Max_0316,Dog,Indie,2025-03-19,Female,18.2,True
+PET0317,Lucy_0317,Dog,Pomeranian,2020-08-31,Male,23.5,True
+PET0318,Max_0318,Dog,Dachshund,2019-04-03,Female,15.5,True
+PET0319,Daisy_0319,Dog,Beagle,2022-12-15,Male,20.6,True
+PET0320,Ruby_0320,Dog,Pug,2019-11-19,Female,17.0,True
+PET0321,Leo_0321,Dog,Shih Tzu,2025-05-16,Male,18.8,True
+PET0322,Bella_0322,Dog,Golden Retriever,2022-04-03,Male,22.8,True
+PET0323,Lucy_0323,Dog,Pomeranian,2024-08-02,Female,11.5,True
+PET0324,Teddy_0324,Dog,Pomeranian,2018-01-05,Male,34.7,True
+PET0325,Daisy_0325,Dog,Indie,2019-12-20,Female,10.0,True
+PET0326,Buddy_0326,Dog,Beagle,2021-02-18,Female,8.3,True
+PET0327,Coco_0327,Dog,Indie,2024-02-29,Male,27.3,True
+PET0328,Bruno_0328,Dog,Mixed Breed,2022-04-16,Female,24.3,True
+PET0329,Luna_0329,Dog,Indie,2023-11-04,Female,23.0,True
+PET0330,Charlie_0330,Dog,Pomeranian,2024-11-11,Male,23.0,True
+PET0331,Bruno_0331,Dog,Labrador Retriever,2018-07-27,Female,17.9,True
+PET0332,Bella_0332,Dog,Indie,2022-07-11,Male,10.8,True
+PET0333,Max_0333,Dog,Pomeranian,2023-01-11,Female,18.6,True
+PET0334,Buddy_0334,Dog,Dachshund,2021-02-28,Female,12.6,True
+PET0335,Lucy_0335,Dog,Golden Retriever,2023-08-03,Female,25.8,True
+PET0336,Bella_0336,Dog,Pug,2024-05-06,Female,16.8,True
+PET0337,Bruno_0337,Dog,Shih Tzu,2020-02-20,Male,11.4,True
+PET0338,Milo_0338,Dog,German Shepherd,2021-12-22,Female,15.4,True
+PET0339,Buddy_0339,Dog,Shih Tzu,2018-02-11,Female,21.3,True
+PET0340,Rocky_0340,Dog,Beagle,2017-09-06,Male,13.5,True
+PET0341,Leo_0341,Dog,Pug,2018-05-16,Male,11.4,True
+PET0342,Luna_0342,Dog,Mixed Breed,2024-06-07,Male,19.9,True
+PET0343,Teddy_0343,Dog,Shih Tzu,2017-07-27,Male,20.0,True
+PET0344,Teddy_0344,Dog,Mixed Breed,2018-05-31,Male,13.9,True
+PET0345,Leo_0345,Dog,Dachshund,2017-10-09,Male,14.2,True
+PET0346,Luna_0346,Dog,German Shepherd,2023-07-30,Female,19.9,True
+PET0347,Max_0347,Dog,Mixed Breed,2025-09-07,Male,6.4,True
+PET0348,Leo_0348,Dog,Golden Retriever,2020-02-10,Male,6.7,True
+PET0349,Charlie_0349,Dog,Golden Retriever,2023-01-22,Male,12.3,True
+PET0350,Leo_0350,Dog,Labrador Retriever,2024-05-31,Male,16.3,True
+PET0351,Coco_0351,Dog,German Shepherd,2017-03-02,Female,20.5,True
+PET0352,Max_0352,Dog,Beagle,2017-03-06,Male,29.8,True
+PET0353,Lucy_0353,Dog,Pomeranian,2018-06-04,Male,24.9,True
+PET0354,Bella_0354,Dog,Pug,2025-05-13,Female,16.7,True
+PET0355,Coco_0355,Dog,Dachshund,2025-09-22,Male,17.8,True
+PET0356,Daisy_0356,Dog,German Shepherd,2022-01-26,Male,10.0,True
+PET0357,Teddy_0357,Dog,Dachshund,2025-02-26,Female,17.9,True
+PET0358,Buddy_0358,Dog,Labrador Retriever,2022-02-20,Male,15.7,True
+PET0359,Leo_0359,Dog,Pomeranian,2022-05-16,Female,20.6,True
+PET0360,Bella_0360,Dog,Pug,2024-09-11,Female,11.4,True
+PET0361,Ruby_0361,Dog,Indie,2017-10-29,Female,22.2,True
+PET0362,Max_0362,Dog,Indie,2023-10-28,Male,30.3,True
+PET0363,Oreo_0363,Dog,Mixed Breed,2020-02-01,Female,17.1,True
+PET0364,Oreo_0364,Dog,Dachshund,2021-04-10,Female,21.2,True
+PET0365,Daisy_0365,Dog,Mixed Breed,2022-02-02,Female,23.5,True
+PET0366,Teddy_0366,Dog,Indie,2018-02-11,Male,14.8,True
+PET0367,Milo_0367,Dog,German Shepherd,2021-10-28,Female,19.8,True
+PET0368,Leo_0368,Dog,Pug,2020-10-20,Female,18.1,True
+PET0369,Lucy_0369,Dog,Indie,2021-08-31,Female,18.8,True
+PET0370,Coco_0370,Dog,Beagle,2021-10-15,Female,11.8,True
+PET0371,Buddy_0371,Dog,Pug,2018-09-18,Male,18.2,True
+PET0372,Leo_0372,Dog,Indie,2018-01-09,Male,22.0,True
+PET0373,Bella_0373,Dog,Shih Tzu,2021-11-04,Male,29.6,True
+PET0374,Bruno_0374,Dog,Mixed Breed,2023-03-29,Female,25.7,True
+PET0375,Bella_0375,Dog,Pomeranian,2024-07-07,Female,35.2,True
+PET0376,Teddy_0376,Dog,Pomeranian,2024-06-18,Male,11.9,True
+PET0377,Oreo_0377,Dog,Beagle,2020-03-24,Female,25.0,True
+PET0378,Oreo_0378,Dog,Dachshund,2018-03-01,Male,19.5,True
+PET0379,Buddy_0379,Dog,Pug,2018-09-26,Male,35.5,True
+PET0380,Coco_0380,Dog,Dachshund,2018-03-20,Female,11.5,True
+PET0381,Teddy_0381,Dog,Beagle,2018-04-16,Male,11.3,True
+PET0382,Leo_0382,Dog,Dachshund,2021-10-24,Male,13.2,True
+PET0383,Ruby_0383,Dog,Beagle,2023-10-31,Male,2.5,True
+PET0384,Charlie_0384,Dog,Beagle,2019-01-09,Female,13.8,True
+PET0385,Bruno_0385,Dog,Golden Retriever,2020-12-08,Male,11.9,True
+PET0386,Buddy_0386,Dog,Pomeranian,2023-05-09,Male,19.2,True
+PET0387,Lucy_0387,Dog,Labrador Retriever,2018-08-05,Male,20.7,True
+PET0388,Daisy_0388,Dog,German Shepherd,2025-05-15,Female,33.0,True
+PET0389,Milo_0389,Dog,Shih Tzu,2021-09-16,Male,25.6,True
+PET0390,Charlie_0390,Dog,Shih Tzu,2021-02-24,Male,13.4,True
+PET0391,Max_0391,Dog,Golden Retriever,2017-08-04,Male,10.8,True
+PET0392,Bella_0392,Dog,Beagle,2024-07-23,Female,21.9,True
+PET0393,Rocky_0393,Dog,Pug,2024-06-04,Female,7.4,True
+PET0394,Charlie_0394,Dog,German Shepherd,2021-08-24,Male,32.7,True
+PET0395,Rocky_0395,Dog,Indie,2020-11-14,Female,27.4,True
+PET0396,Buddy_0396,Dog,Mixed Breed,2024-08-09,Female,14.2,True
+PET0397,Buddy_0397,Dog,Beagle,2022-11-29,Male,4.3,True
+PET0398,Rocky_0398,Dog,Mixed Breed,2019-06-23,Male,28.8,True
+PET0399,Luna_0399,Dog,Beagle,2017-02-01,Male,17.1,True
+PET0400,Max_0400,Dog,Beagle,2025-08-10,Female,27.9,True
+PET0401,Bella_0401,Dog,Labrador Retriever,2020-09-05,Female,5.2,True
+PET0402,Rocky_0402,Dog,Golden Retriever,2025-05-18,Male,13.2,True
+PET0403,Daisy_0403,Dog,German Shepherd,2021-04-07,Female,18.0,True
+PET0404,Rocky_0404,Dog,Labrador Retriever,2017-10-23,Female,18.4,True
+PET0405,Milo_0405,Dog,Indie,2017-03-18,Female,14.4,True
+PET0406,Rocky_0406,Dog,Mixed Breed,2023-06-17,Female,23.0,True
+PET0407,Buddy_0407,Dog,Pomeranian,2024-12-16,Female,9.5,True
+PET0408,Rocky_0408,Dog,Labrador Retriever,2018-04-17,Female,16.9,True
+PET0409,Teddy_0409,Dog,Mixed Breed,2018-12-05,Female,19.0,True
+PET0410,Ruby_0410,Dog,Shih Tzu,2024-09-25,Male,22.1,True
+PET0411,Leo_0411,Dog,Indie,2021-11-24,Male,23.7,True
+PET0412,Oreo_0412,Dog,Pomeranian,2021-11-20,Male,9.0,True
+PET0413,Leo_0413,Dog,Beagle,2021-06-10,Female,5.7,True
+PET0414,Coco_0414,Dog,Golden Retriever,2019-06-27,Male,28.2,True
+PET0415,Buddy_0415,Dog,Indie,2022-09-22,Male,20.7,True
+PET0416,Coco_0416,Dog,Shih Tzu,2025-09-15,Male,12.0,True
+PET0417,Bella_0417,Dog,Golden Retriever,2019-08-26,Female,30.4,True
+PET0418,Max_0418,Dog,Mixed Breed,2019-03-20,Male,18.9,True
+PET0419,Teddy_0419,Dog,Indie,2025-07-11,Male,27.4,True
+PET0420,Buddy_0420,Dog,Pug,2025-09-01,Female,18.5,True
+PET0421,Oreo_0421,Dog,Mixed Breed,2025-06-18,Female,34.5,True
+PET0422,Ruby_0422,Dog,Mixed Breed,2024-08-21,Female,32.0,True
+PET0423,Coco_0423,Dog,Golden Retriever,2024-01-14,Female,16.0,True
+PET0424,Milo_0424,Dog,Pug,2017-10-07,Female,25.8,True
+PET0425,Charlie_0425,Dog,Mixed Breed,2025-12-06,Male,23.2,True
+PET0426,Daisy_0426,Dog,Indie,2020-12-12,Female,28.9,True
+PET0427,Milo_0427,Dog,Labrador Retriever,2022-03-07,Male,10.3,True
+PET0428,Leo_0428,Dog,Beagle,2021-02-19,Male,23.5,True
+PET0429,Leo_0429,Dog,Indie,2024-03-25,Female,26.5,True
+PET0430,Oreo_0430,Dog,Dachshund,2022-03-11,Male,3.9,True
+PET0431,Ruby_0431,Dog,Mixed Breed,2022-01-17,Male,8.5,True
+PET0432,Oreo_0432,Dog,Pug,2020-08-09,Male,2.5,True
+PET0433,Milo_0433,Dog,Indie,2017-09-11,Female,15.8,True
+PET0434,Bella_0434,Dog,Dachshund,2025-01-04,Male,23.7,True
+PET0435,Luna_0435,Dog,Pug,2017-06-10,Female,30.0,True
+PET0436,Daisy_0436,Dog,Mixed Breed,2022-11-17,Male,18.6,True
+PET0437,Coco_0437,Dog,Beagle,2021-01-30,Female,31.0,True
+PET0438,Teddy_0438,Dog,Shih Tzu,2021-08-02,Male,7.0,True
+PET0439,Buddy_0439,Dog,Shih Tzu,2025-11-07,Male,4.4,True
+PET0440,Bella_0440,Dog,Dachshund,2020-09-12,Female,17.6,True
+PET0441,Charlie_0441,Dog,Mixed Breed,2020-03-09,Male,21.1,True
+PET0442,Bella_0442,Dog,Mixed Breed,2020-09-27,Male,17.7,True
+PET0443,Charlie_0443,Dog,Pomeranian,2020-12-03,Male,2.5,True
+PET0444,Lucy_0444,Dog,Indie,2023-09-04,Female,17.3,True
+PET0445,Rocky_0445,Dog,Shih Tzu,2023-04-09,Male,7.6,True
+PET0446,Lucy_0446,Dog,Dachshund,2024-07-07,Male,23.4,True
+PET0447,Buddy_0447,Dog,Pomeranian,2024-03-31,Female,20.9,True
+PET0448,Coco_0448,Dog,Beagle,2017-03-16,Male,10.5,True
+PET0449,Coco_0449,Dog,Pug,2019-05-28,Male,13.9,True
+PET0450,Max_0450,Dog,Golden Retriever,2019-07-17,Male,9.5,True
+PET0451,Leo_0451,Dog,Indie,2020-04-26,Male,17.5,True
+PET0452,Coco_0452,Dog,Mixed Breed,2024-06-04,Male,25.6,True
+PET0453,Rocky_0453,Dog,Golden Retriever,2023-09-13,Male,10.1,True
+PET0454,Leo_0454,Dog,Mixed Breed,2019-01-11,Male,22.0,True
+PET0455,Milo_0455,Dog,Labrador Retriever,2025-02-01,Female,13.8,True
+PET0456,Buddy_0456,Dog,German Shepherd,2021-02-01,Female,11.7,True
+PET0457,Charlie_0457,Dog,Pug,2023-11-06,Male,17.1,True
+PET0458,Luna_0458,Dog,Beagle,2022-12-28,Female,9.7,True
+PET0459,Coco_0459,Dog,Mixed Breed,2019-03-06,Female,13.6,True
+PET0460,Teddy_0460,Dog,Beagle,2022-03-07,Female,8.4,True
+PET0461,Daisy_0461,Dog,Pomeranian,2022-08-22,Male,33.7,True
+PET0462,Teddy_0462,Dog,Mixed Breed,2019-03-29,Male,18.3,True
+PET0463,Bruno_0463,Dog,Pug,2019-10-22,Female,12.4,True
+PET0464,Ruby_0464,Dog,Indie,2023-03-22,Male,19.7,True
+PET0465,Bella_0465,Dog,Golden Retriever,2020-03-13,Female,17.1,True
+PET0466,Ruby_0466,Dog,Dachshund,2022-01-15,Male,16.2,True
+PET0467,Bella_0467,Dog,German Shepherd,2021-11-27,Female,22.9,True
+PET0468,Ruby_0468,Dog,Labrador Retriever,2020-12-02,Female,24.1,True
+PET0469,Rocky_0469,Dog,Dachshund,2017-08-07,Female,13.8,True
+PET0470,Rocky_0470,Dog,Indie,2019-08-24,Female,13.4,True
+PET0471,Bruno_0471,Dog,Shih Tzu,2019-07-09,Male,15.8,True
+PET0472,Buddy_0472,Dog,Shih Tzu,2025-01-06,Male,2.5,True
+PET0473,Bruno_0473,Dog,Beagle,2018-07-18,Female,5.9,True
+PET0474,Leo_0474,Dog,Golden Retriever,2024-10-22,Female,28.9,True
+PET0475,Oreo_0475,Dog,Labrador Retriever,2022-01-12,Male,31.2,True
+PET0476,Charlie_0476,Dog,German Shepherd,2017-03-19,Male,16.0,True
+PET0477,Lucy_0477,Dog,Mixed Breed,2023-02-26,Female,22.6,True
+PET0478,Teddy_0478,Dog,Beagle,2018-04-01,Male,20.5,True
+PET0479,Bella_0479,Dog,Labrador Retriever,2020-05-18,Male,42.6,True
+PET0480,Buddy_0480,Dog,Mixed Breed,2021-09-16,Female,27.0,True
+PET0481,Bella_0481,Dog,Pug,2017-09-15,Male,17.0,True
+PET0482,Daisy_0482,Dog,Mixed Breed,2024-02-02,Male,10.4,True
+PET0483,Max_0483,Dog,Beagle,2025-01-22,Female,5.1,True
+PET0484,Oreo_0484,Dog,Shih Tzu,2017-01-07,Male,19.6,True
+PET0485,Rocky_0485,Dog,Golden Retriever,2023-05-27,Male,11.9,True
+PET0486,Coco_0486,Dog,Indie,2022-11-15,Male,6.6,True
+PET0487,Leo_0487,Dog,Pug,2021-05-19,Male,12.8,True
+PET0488,Rocky_0488,Dog,Shih Tzu,2024-02-17,Female,9.3,True
+PET0489,Bruno_0489,Dog,Shih Tzu,2025-05-20,Male,31.5,True
+PET0490,Luna_0490,Dog,Indie,2020-11-13,Female,25.1,True
+PET0491,Bruno_0491,Dog,Shih Tzu,2018-07-01,Female,17.9,True
+PET0492,Max_0492,Dog,Pug,2024-03-17,Female,29.8,True
+PET0493,Max_0493,Dog,Golden Retriever,2024-02-01,Male,18.6,True
+PET0494,Teddy_0494,Dog,Pug,2025-01-11,Male,11.1,True
+PET0495,Luna_0495,Dog,Labrador Retriever,2020-04-16,Male,30.2,True
+PET0496,Coco_0496,Dog,Beagle,2017-06-21,Female,22.3,True
+PET0497,Milo_0497,Dog,Beagle,2023-02-03,Male,9.7,True
+PET0498,Buddy_0498,Dog,German Shepherd,2025-06-13,Female,16.5,True
+PET0499,Leo_0499,Dog,Labrador Retriever,2021-01-02,Female,11.0,True
+PET0500,Bella_0500,Dog,Shih Tzu,2020-01-25,Female,6.9,True

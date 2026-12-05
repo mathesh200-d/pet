@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Local/private data and uploads
+uploads/
+private_data/
+*.pdf
+*.jpg
+*.jpeg
+*.png
